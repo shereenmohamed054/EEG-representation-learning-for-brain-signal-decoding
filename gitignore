@@ -1,0 +1,6 @@
+*.npz
+*.npy
+*.pt
+*.mat
+__pycache__/
+.ipynb_checkpoints/
