@@ -88,22 +88,6 @@ eeg-representation-learning-zuco/
     `-- demo_ZGW_*.png
 ```
 
-Working directory on Google Drive (not part of the repository):
-
-```
-eeg_project/
-|-- 01_data/converted/          per-subject .npz files (200 Hz)
-|-- 02_preprocessed/            windows, metadata.csv, splits.json
-|-- 02_preprocessed_mid/        extended run (14 subjects)
-|-- 03_representations/         one .npy per method and dataset
-|-- 03_representations_mid/
-|-- models/                     self-supervised checkpoints
-|-- 04_decoding/                decoding, block hold-out, extended-run results
-|-- 05_robustness/              degradation and quality-aware results
-|-- 06_generalization/          leave-one-subject-out and transfer results
-|-- 07_report/                  master table, figures, report
-`-- logs/                       stage completion markers
-```
 
 ## Stage to output map
 
